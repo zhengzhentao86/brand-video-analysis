@@ -1,0 +1,13 @@
+# 品牌视频经营分析 · Connect ad creative evidence to product pages and conversion tests
+
+> 品牌视频分析、投放素材分析、广告创意优化、独立站转化、商品页承接。把素材表现、原片证据与商品页承接放在一起，决定下一轮改创意还是改页面。需要连接广告与落地页、转化环节时使用。只要好差素材对比时用 S6。
+
+素材表、指标定义和可读原片。判断商品页还需要对应页面或截图。
+
+- [Skill](https://github.com/zhengzhentao86/brand-video-analysis/blob/main/skills/brand-video-analysis/SKILL.md)
+- [Install](https://github.com/zhengzhentao86/brand-video-analysis/blob/main/docs/INSTALLATION.md)
+- [Example](https://github.com/zhengzhentao86/brand-video-analysis/blob/main/docs/EXAMPLES.md)
+- [FAQ](https://github.com/zhengzhentao86/brand-video-analysis/blob/main/docs/FAQ.md)
+- [中文导航](https://zhengzhentao86.github.io/ai-ecommerce-skills/brand-video-analysis.html)
+
+本仓库公开可见，未提供独立的开源许可证。商用、改编或再分发前请向作者确认授权。

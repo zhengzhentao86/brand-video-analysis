@@ -1,4 +1,28 @@
-# 品牌视频经营分析
+# 品牌视频经营分析｜从广告看到商品页
+
+把素材表现、原片证据与商品页承接放在一起，决定下一轮改创意还是改页面。
+
+[郑镇涛 AI 电商技能库](https://zhengzhentao86.github.io/ai-ecommerce-skills/) · [在线示例](https://zhengzhentao86.github.io/ai-ecommerce-skills/brand-video-analysis.html) · [English](README_EN.md) · [下载技能包](https://github.com/zhengzhentao86/brand-video-analysis/releases/latest/download/brand-video-analysis.zip)
+
+## 这样开始
+
+素材表、指标定义和可读原片。判断商品页还需要对应页面或截图。
+
+> 广告点进来的人不少，商品页下单少，帮我排查素材和页面有没有脱节。
+
+**教学示例**　对照广告第一处承诺与商品页首屏。如果视频主打单手开盖、页面只展示颜色，先测试首屏加入开盖演示。未读页面前这是检查项。
+
+```bash
+npx skills add zhengzhentao86/brand-video-analysis --skill brand-video-analysis
+```
+
+[安装说明](docs/INSTALLATION.md) · [案例](docs/EXAMPLES.md) · [常见问题](docs/FAQ.md) · [场景选择](docs/USE-CASES.md)
+
+相关技能　[抖音罗盘爆款榜采集](https://github.com/zhengzhentao86/douyin-compass-rank-collector) · [抖音电商内容策略 S1–S4](https://github.com/zhengzhentao86/douyin-content-strategy-skill)
+
+**许可**　本仓库公开可见，未提供独立的开源许可证。商用、改编或再分发前请向作者确认授权。
+
+---
 
 给出产品、用途和素材表，生成**结论先行、指导下一步制作与经营优化**的 HTML 报告。
 
